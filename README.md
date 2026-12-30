@@ -57,6 +57,7 @@ Building **RAG pipelines**, **Agentic AI workflows**, and **Machine Learning sys
 ### 📊 GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AlieNbee239&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlieNbee239&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AlieNbee239&theme=tokyonight" alt="GitHub Profile Summary" />
+  <br />
+  <img src="https://streak-stats.demolab.com?user=AlieNbee239&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
