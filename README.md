@@ -11,7 +11,6 @@ Building **RAG pipelines**, **Agentic AI workflows**, and **Machine Learning sys
 [![GitHub](https://img.shields.io/badge/GitHub-AlieNbee239-181717?style=for-the-badge&logo=github)](https://github.com/AlieNbee239)
 [![IIT Patna Email](https://img.shields.io/badge/IITP_Email-supratik__pa2610mth53%40iitp.ac.in-003366?style=for-the-badge&logo=gmail&logoColor=white)](mailto:supratik_pa2610mth53@iitp.ac.in)
 [![Personal Email](https://img.shields.io/badge/Email-myselfsupratik%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:myselfsupratik@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-myself__supratik-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/myself_supratik)
 
 </div>
 
