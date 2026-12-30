@@ -51,13 +51,3 @@ Building **RAG pipelines**, **Agentic AI workflows**, and **Machine Learning sys
 | [**machine-learning-mini-projects**](https://github.com/AlieNbee239/machine-learning-mini-projects) | Hands-on machine learning models and exploratory data analysis notebooks | Python, Jupyter |
 | [**pdf-merge**](https://github.com/AlieNbee239/pdf-merge) | Lightweight Python utility for merging PDF documents | Python |
 | [**iitp-dsa-assignments**](https://github.com/AlieNbee239/iitp-dsa-assignments) & [**leedcode-solution**](https://github.com/AlieNbee239/leedcode-solution) | Data Structures, Algorithms, and problem-solving in Python | Python |
-
----
-
-### 📊 GitHub Activity
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AlieNbee239&theme=tokyonight" alt="GitHub Profile Summary" />
-  <br />
-  <img src="https://streak-stats.demolab.com?user=AlieNbee239&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
