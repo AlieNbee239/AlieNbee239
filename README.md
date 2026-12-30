@@ -2,12 +2,16 @@
 
 # Hi, I'm Supratik Mandal 👋
 
-**AI / GenAI Engineer & Developer | IIT Patna**
+**M.Tech in Artificial Intelligence & Data Science Engineering**  
+*(Joint Program — IIT Patna & IIIT Ranchi)*
 
-Building production-ready **RAG pipelines**, **Agentic AI workflows**, and **ML applications** with Python, LangChain, and LangGraph.
+Building **RAG pipelines**, **Agentic AI workflows**, and **Machine Learning systems** with Python, LangChain, and LangGraph.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-supratikmandal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/supratikmandal/)
 [![GitHub](https://img.shields.io/badge/GitHub-AlieNbee239-181717?style=for-the-badge&logo=github)](https://github.com/AlieNbee239)
-[![Email](https://img.shields.io/badge/Email-myselfsupratik%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:myselfsupratik@gmail.com)
+[![IIT Patna Email](https://img.shields.io/badge/IITP_Email-supratik__pa2610mth53%40iitp.ac.in-003366?style=for-the-badge&logo=gmail&logoColor=white)](mailto:supratik_pa2610mth53@iitp.ac.in)
+[![Personal Email](https://img.shields.io/badge/Email-myselfsupratik%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:myselfsupratik@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-myself__supratik-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/myself_supratik)
 
 </div>
 
@@ -15,10 +19,10 @@ Building production-ready **RAG pipelines**, **Agentic AI workflows**, and **ML 
 
 ### 🚀 About Me
 
+- 🎓 **M.Tech student in Artificial Intelligence & Data Science Engineering** *(Joint Program, IIT Patna & IIIT Ranchi)*
 - 🔭 Currently building **end-to-end RAG architectures & ReAct AI Agents** using **LangChain**, **LangGraph**, and **LangSmith**
-- 🧠 Experienced in **Hybrid Search (BM25 + Dense Retrieval)**, **LLM Reranking**, **Semantic Chunking**, and **Vector Databases (FAISS, ChromaDB)**
-- 💻 Strong foundation in **Data Structures & Algorithms** (Python) and **Full-Stack Web Development** (TypeScript, JS)
-- 🎓 **IIT Patna**
+- 🧠 Hands-on experience with **Hybrid Search (BM25 + Dense Retrieval)**, **LLM Reranking**, **Semantic Chunking**, and **Vector Databases (FAISS, ChromaDB)**
+- 💻 Strong foundation in **Data Structures & Algorithms** in Python
 
 ---
 
@@ -34,8 +38,6 @@ Building production-ready **RAG pipelines**, **Agentic AI workflows**, and **ML 
 
 **Languages & Tools**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
@@ -46,10 +48,9 @@ Building production-ready **RAG pipelines**, **Agentic AI workflows**, and **ML 
 | Project | Description | Tech |
 | :--- | :--- | :--- |
 | [**rag-implementation**](https://github.com/AlieNbee239/rag-implementation) | End-to-end RAG & Agentic AI: document parsing, embeddings, ChromaDB, FAISS, semantic chunking, BM25 + dense hybrid search, LLM reranking, LangGraph routers & ReAct agents | Python, LangChain, LangGraph, FAISS, ChromaDB |
-| [**academe-student-hub**](https://github.com/AlieNbee239/academe---student-hub---management-portal) | Student Hub & Management Portal web application | TypeScript |
 | [**machine-learning-mini-projects**](https://github.com/AlieNbee239/machine-learning-mini-projects) | Hands-on machine learning models and exploratory data analysis notebooks | Python, Jupyter |
 | [**pdf-merge**](https://github.com/AlieNbee239/pdf-merge) | Lightweight Python utility for merging PDF documents | Python |
-| [**iitp-dsa-assignments**](https://github.com/AlieNbee239/iitp-dsa-assignments) & [**leedcode-solution**](https://github.com/AlieNbee239/leedcode-solution) | Data Structures, Algorithms, and competitive coding solutions | Python |
+| [**iitp-dsa-assignments**](https://github.com/AlieNbee239/iitp-dsa-assignments) & [**leedcode-solution**](https://github.com/AlieNbee239/leedcode-solution) | Data Structures, Algorithms, and problem-solving in Python | Python |
 
 ---
 
